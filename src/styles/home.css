@@ -1,0 +1,235 @@
+/* ===== Page + Typography ===== */
+:root {
+    --bg: #f2f3f5;
+    --card: #ffffff;
+    --muted: #6b7280;
+    --shadow: 0 10px 20px rgba(0, 0, 0, .10);
+    --shadow-soft: 0 8px 16px rgba(0, 0, 0, .08);
+    --brand: #0f0f10;
+    /* navbar bg */
+    --brand-contrast: #ffffff;
+    --accent: #2f7cf6;
+    /* active link underline */
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+    height: 100%;
+}
+
+body {
+    margin: 0;
+    font-family: "Inter", "Segoe UI", Arial, sans-serif;
+
+    background: linear-gradient(135deg,
+            #f8fafc 0%,
+            #eef2ff 50%,
+            #f1f5f9 100%);
+
+    min-height: 100vh;
+}
+
+.visually-hidden {
+    position: absolute !important;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    border: 0;
+}
+
+/* ===== Navbar ===== */
+.navbar {
+    background: var(--brand);
+    color: var(--brand-contrast);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, .25);
+}
+
+.nav-inner {
+    max-width: 1160px;
+    margin: 0 auto;
+    height: 64px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 20px;
+}
+
+.brand {
+    font-weight: 700;
+    letter-spacing: .2px;
+    cursor: pointer;
+}
+
+.links {
+    display: flex;
+    gap: 24px;
+}
+
+.nav-link {
+    color: var(--brand-contrast);
+    text-decoration: none;
+    font-weight: 500;
+    padding: 6px 0;
+    border-bottom: 2px solid transparent;
+    box-sizing: border-box;
+    transition: color .2s ease, border-color .2s ease;
+}
+
+.nav-link:hover {
+    color: #e9eefc;
+    border-bottom-color: rgba(255, 255, 255, .25);
+}
+
+/* NavLink adds an .active class when route matches */
+.nav-link.active {
+    border-bottom-color: var(--accent);
+    color: #e9eefc;
+}
+
+/* ===== Page Container ===== */
+.home-container {
+    max-width: 1160px;
+    margin: 0 auto;
+    padding: 32px 20px 80px;
+}
+
+/* ===== Hero ===== */
+.hero {
+    background: var(--bg);
+    border-radius: 14px;
+    padding: 48px 24px;
+    text-align: center;
+    box-shadow: var(--shadow);
+    margin-bottom: 28px;
+}
+
+.hero h1 {
+    font-size: 2rem;
+    margin: 0 0 10px;
+    letter-spacing: .2px;
+}
+
+.hero p {
+    margin: 0;
+    color: var(--muted);
+}
+
+/* ===== Sports Cards ===== */
+.sports-section {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+    margin: 28px 0 42px;
+}
+
+.sport-card {
+    background: var(--card);
+    border-radius: 14px;
+    box-shadow: var(--shadow-soft);
+    padding: 24px;
+    display: grid;
+    place-items: center;
+    text-align: center;
+    cursor: pointer;
+    transition: transform .18s ease, box-shadow .18s ease;
+}
+
+.sport-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 24px rgba(0, 0, 0, .12);
+}
+
+.sport-card .icon {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.sport-card h3 {
+    margin: 0 0 6px;
+}
+
+.sport-card p {
+    margin: 0;
+    color: var(--muted);
+}
+
+/* ===== Features ===== */
+.features {
+    margin-top: 8px;
+}
+
+.features h2 {
+    text-align: center;
+    margin: 0 0 16px;
+}
+
+.feature-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 16px;
+}
+
+.feature-card {
+    background: var(--card);
+    border-radius: 12px;
+    box-shadow: var(--shadow-soft);
+    padding: 18px;
+}
+
+.feature-card h4 {
+    margin: 0 0 8px;
+}
+
+.feature-card p {
+    margin: 0;
+    color: var(--muted);
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 900px) {
+    .sports-section {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .feature-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media (max-width: 560px) {
+    .nav-inner {
+        height: auto;
+        flex-direction: column;
+        gap: 8px;
+        padding: 10px 16px;
+    }
+
+    .links {
+        gap: 16px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .sports-section {
+        grid-template-columns: 1fr;
+    }
+
+    .feature-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .hero {
+        padding: 36px 18px;
+    }
+}

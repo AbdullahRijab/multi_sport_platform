@@ -1,0 +1,100 @@
+body {
+    font-family: "Inter", sans-serif;
+    background: #ffffff;
+    color: #111;
+}
+
+/* ===== CARDS ===== */
+
+.card {
+    background: white;
+    border-radius: 12px;
+    padding: 20px;
+
+    box-shadow:
+        0 4px 6px rgba(0, 0, 0, 0.05),
+        0 10px 15px rgba(0, 0, 0, 0.05);
+
+    transition: transform 0.25s ease;
+}
+
+.card:hover {
+    transform: translateY(-3px);
+}
+
+/* ===== STAT CARDS ===== */
+
+.stat-card {
+    background: white;
+    border-radius: 12px;
+    padding: 20px;
+
+    box-shadow:
+        0 4px 6px rgba(0, 0, 0, 0.05),
+        0 10px 15px rgba(0, 0, 0, 0.05);
+
+    transition: all 0.25s ease;
+}
+
+.stat-card:hover {
+    transform: translateY(-4px);
+
+    box-shadow:
+        0 10px 20px rgba(0, 0, 0, 0.08);
+}
+
+/* ===== ANALYTICS CHART CARDS (NEW) ===== */
+
+.analytics-card {
+
+    background: white;
+
+    border-radius: 14px;
+
+    padding: 25px;
+
+    margin-top: 25px;
+
+    box-shadow:
+        0 6px 16px rgba(0, 0, 0, 0.08);
+}
+
+.analytics-title {
+
+    font-size: 18px;
+
+    font-weight: 600;
+
+    margin-bottom: 20px;
+}
+
+/* ===== PREDICTION CARD ===== */
+
+.prediction-card {
+    background: #ffffff;
+    padding: 20px;
+    border-radius: 12px;
+    margin-bottom: 20px;
+
+    box-shadow:
+        0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+/* ===== PROGRESS BAR ===== */
+
+.progress {
+    height: 10px;
+    background: #e5e7eb;
+    border-radius: 5px;
+    margin-bottom: 10px;
+}
+
+.teamA {
+    background: #22c55e;
+    height: 10px;
+}
+
+.teamB {
+    background: #ef4444;
+    height: 10px;
+}
