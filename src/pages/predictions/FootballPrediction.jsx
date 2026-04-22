@@ -1,5 +1,6 @@
 import MatchPrediction from "../../components/analytics/MatchPrediction";
 
+// Displays multiple football predictions
 export default function FootballPrediction() {
 
     return (
@@ -7,6 +8,7 @@ export default function FootballPrediction() {
 
             <h1>Football Match Predictions ⚽</h1>
 
+            {/* Individual match predictions */}
             <MatchPrediction
                 teamAName="Arsenal"
                 teamBName="Chelsea"

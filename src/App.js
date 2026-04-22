@@ -1,6 +1,7 @@
 import React from "react";
 import { Routes, Route } from "react-router-dom";
 
+/* Import all pages */
 import Home from "./pages/Home";
 import SportsHub from "./pages/SportsHub";
 
@@ -16,11 +17,12 @@ import CricketPrediction from "./pages/predictions/CricketPrediction";
 
 import Statistics from "./pages/Statistics";
 
+/* Main application routing */
 function App() {
   return (
     <Routes>
 
-      {/* Home */}
+      {/* Home Page */}
       <Route path="/" element={<Home />} />
 
       {/* Sports Hub */}

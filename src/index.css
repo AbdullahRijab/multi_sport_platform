@@ -1,13 +1,21 @@
+/* ===== GLOBAL BODY STYLING ===== */
 body {
   margin: 0;
+  /* Remove default browser margin */
+
+  /* System font stack for better performance and consistency */
   font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
     'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
     sans-serif;
+
+  /* Improve text rendering (especially on macOS & iOS) */
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
 
+/* ===== CODE BLOCK STYLING ===== */
 code {
+  /* Monospace fonts for code readability */
   font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
     monospace;
 }

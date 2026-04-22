@@ -1,3 +1,4 @@
+/* Main container for Sports Hub page */
 .sports-hub-container {
     max-width: 1160px;
     margin: 0 auto;
@@ -6,16 +7,14 @@
     font-family: "Inter", sans-serif;
 }
 
-
-/* GRID */
+/* ===== GRID LAYOUT ===== */
 .sports-grid {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
     gap: 30px;
 }
 
-
-/* CARD */
+/* ===== SPORT CARD ===== */
 .sports-card {
     position: relative;
     height: 220px;
@@ -28,23 +27,20 @@
     transition: transform 0.35s ease, box-shadow 0.35s ease;
 }
 
-
-/* HOVER */
+/* Hover animation */
 .sports-card:hover {
     transform: translateY(-10px) scale(1.02);
     box-shadow: 0 25px 60px rgba(0, 0, 0, 0.25);
 }
 
-
-/* OVERLAY */
+/* Overlay for color tint */
 .sports-card-overlay {
     position: absolute;
     inset: 0;
     opacity: 0.65;
 }
 
-
-/* CONTENT */
+/* Text content inside card */
 .sports-card-content {
     position: absolute;
     bottom: 25px;

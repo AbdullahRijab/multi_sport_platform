@@ -3,18 +3,23 @@ import SportPage from "../components/SportPage";
 import FootballAnalytics from "../components/analytics/FootballAnalytics";
 import { getLiveMatches } from "../services/sportsApi";
 
+// Functional component for Football page
 export default function Football() {
 
+    // State to store match data
     const [matches, setMatches] = useState([]);
 
+    // Fetch live matches when component loads
     useEffect(() => {
 
         async function loadMatches() {
 
             try {
 
+                // Fetch data from API
                 const data = await getLiveMatches();
 
+                // Format API response into UI-friendly structure
                 const formatted = data.map(match => ({
                     home: match.teams.home.name,
                     away: match.teams.away.name,
@@ -28,7 +33,7 @@ export default function Football() {
 
                 console.log("API error:", error);
 
-                // fallback matches if API fails
+                // Fallback data if API fails
                 setMatches([
                     { home: "Aston Villa", away: "Chelsea", score: "1 - 4", status: "FT" },
                     { home: "Newcastle", away: "Manchester United", score: "2 - 1", status: "FT" },
@@ -49,6 +54,7 @@ export default function Football() {
 
     }, []);
 
+    // League standings data
     const teams = [
         { name: "Arsenal", points: 67 },
         { name: "Manchester City", points: 60 },
@@ -62,6 +68,7 @@ export default function Football() {
         { name: "Fulham", points: 40 }
     ];
 
+    // Key statistics displayed on page
     const stats = [
         { label: "Matches Today", value: matches.length },
         { label: "Top Scorer", value: "Erling Haaland" },
@@ -78,7 +85,7 @@ export default function Football() {
             stats={stats}
             matches={matches}
             teams={teams}
-            analytics={<FootballAnalytics />}
+            analytics={<FootballAnalytics />} // Inject analytics component
         />
 
     );

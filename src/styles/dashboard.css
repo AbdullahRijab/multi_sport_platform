@@ -1,29 +1,35 @@
+/* ===== GLOBAL BODY STYLE ===== */
 body {
     font-family: "Inter", sans-serif;
+    /* Modern readable font */
     background: #ffffff;
+    /* White background */
     color: #111;
+    /* Dark text for contrast */
 }
 
-/* ===== CARDS ===== */
-
+/* ===== CARD COMPONENT ===== */
 .card {
     background: white;
     border-radius: 12px;
+    /* Rounded corners */
     padding: 20px;
 
+    /* Soft shadow for depth */
     box-shadow:
         0 4px 6px rgba(0, 0, 0, 0.05),
         0 10px 15px rgba(0, 0, 0, 0.05);
 
     transition: transform 0.25s ease;
+    /* Smooth hover animation */
 }
 
 .card:hover {
     transform: translateY(-3px);
+    /* Slight lift effect */
 }
 
 /* ===== STAT CARDS ===== */
-
 .stat-card {
     background: white;
     border-radius: 12px;
@@ -43,8 +49,7 @@ body {
         0 10px 20px rgba(0, 0, 0, 0.08);
 }
 
-/* ===== ANALYTICS CHART CARDS (NEW) ===== */
-
+/* ===== ANALYTICS CARDS ===== */
 .analytics-card {
 
     background: white;
@@ -69,7 +74,6 @@ body {
 }
 
 /* ===== PREDICTION CARD ===== */
-
 .prediction-card {
     background: #ffffff;
     padding: 20px;
@@ -81,20 +85,22 @@ body {
 }
 
 /* ===== PROGRESS BAR ===== */
-
 .progress {
     height: 10px;
     background: #e5e7eb;
+    /* Grey background */
     border-radius: 5px;
     margin-bottom: 10px;
 }
 
 .teamA {
     background: #22c55e;
+    /* Green (Team A win probability) */
     height: 10px;
 }
 
 .teamB {
     background: #ef4444;
+    /* Red (Team B win probability) */
     height: 10px;
 }

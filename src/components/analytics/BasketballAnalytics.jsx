@@ -16,6 +16,7 @@ import {
 
 import MatchPrediction from "./MatchPrediction";
 
+// Player performance statistics
 const statData = [
     { name: "Points", value: 32 },
     { name: "Rebounds", value: 12 },
@@ -23,6 +24,7 @@ const statData = [
     { name: "Steals", value: 4 }
 ];
 
+// Trend of points scored across games
 const trendData = [
     { game: "Game 1", points: 25 },
     { game: "Game 2", points: 30 },
@@ -31,14 +33,17 @@ const trendData = [
     { game: "Game 5", points: 29 }
 ];
 
+// Shot type distribution
 const shotDistribution = [
     { name: "2PT", value: 45 },
     { name: "3PT", value: 35 },
     { name: "Free Throw", value: 20 }
 ];
 
+// Chart colours
 const COLORS = ["#FF8042", "#0088FE", "#00C49F"];
 
+// Functional component for Basketball Analytics
 export default function BasketballAnalytics() {
 
     return (
@@ -49,13 +54,15 @@ export default function BasketballAnalytics() {
                 Basketball Analytics 🏀
             </h2>
 
+            {/* Grid layout */}
             <div style={{
                 display: "grid",
                 gridTemplateColumns: "repeat(auto-fit,minmax(350px,1fr))",
                 gap: 30
             }}>
 
-                {/* Player Stats */}
+                {/* ================= BAR CHART ================= */}
+                {/* Player statistics */}
                 <div className="card">
 
                     <h3>Player Statistics</h3>
@@ -80,7 +87,8 @@ export default function BasketballAnalytics() {
 
                 </div>
 
-                {/* Points Trend */}
+                {/* ================= LINE CHART ================= */}
+                {/* Points trend over games */}
                 <div className="card">
 
                     <h3>Points Trend</h3>
@@ -110,7 +118,8 @@ export default function BasketballAnalytics() {
 
                 </div>
 
-                {/* Shot Distribution */}
+                {/* ================= PIE CHART ================= */}
+                {/* Shot distribution */}
                 <div className="card">
 
                     <h3>Shot Distribution</h3>
@@ -147,6 +156,7 @@ export default function BasketballAnalytics() {
 
             </div>
 
+            {/* Prediction model */}
             <div style={{ marginTop: 40 }}>
                 <MatchPrediction
                     teamAName="Lakers"

@@ -16,6 +16,7 @@ import {
 
 import MatchPrediction from "./MatchPrediction";
 
+// Batting performance trend
 const runTrend = [
     { match: "Match 1", runs: 45 },
     { match: "Match 2", runs: 78 },
@@ -24,6 +25,7 @@ const runTrend = [
     { match: "Match 5", runs: 54 }
 ];
 
+// Player statistics
 const playerStats = [
     { name: "Runs", value: 320 },
     { name: "Fours", value: 40 },
@@ -31,6 +33,7 @@ const playerStats = [
     { name: "Strike Rate", value: 135 }
 ];
 
+// Types of wickets taken
 const wicketTypes = [
     { name: "Bowled", value: 30 },
     { name: "Caught", value: 45 },
@@ -38,8 +41,10 @@ const wicketTypes = [
     { name: "Run Out", value: 10 }
 ];
 
+// Colour scheme
 const COLORS = ["#ff4d4f", "#2196F3", "#FFC107", "#4CAF50"];
 
+// Functional component for Cricket Analytics
 export default function CricketAnalytics() {
 
     return (
@@ -50,13 +55,15 @@ export default function CricketAnalytics() {
                 Cricket Analytics 🏏
             </h2>
 
+            {/* Grid layout */}
             <div style={{
                 display: "grid",
                 gridTemplateColumns: "repeat(auto-fit,minmax(350px,1fr))",
                 gap: 30
             }}>
 
-                {/* Batting Trend */}
+                {/* ================= LINE CHART ================= */}
+                {/* Batting trend */}
                 <div className="card">
 
                     <h3>Batting Trend</h3>
@@ -86,7 +93,8 @@ export default function CricketAnalytics() {
 
                 </div>
 
-                {/* Player Stats */}
+                {/* ================= BAR CHART ================= */}
+                {/* Player performance */}
                 <div className="card">
 
                     <h3>Player Performance</h3>
@@ -111,7 +119,8 @@ export default function CricketAnalytics() {
 
                 </div>
 
-                {/* Wicket Distribution */}
+                {/* ================= PIE CHART ================= */}
+                {/* Wicket distribution */}
                 <div className="card">
 
                     <h3>Wicket Distribution</h3>
@@ -148,6 +157,7 @@ export default function CricketAnalytics() {
 
             </div>
 
+            {/* Prediction model */}
             <div style={{ marginTop: 40 }}>
                 <MatchPrediction
                     teamAName="India"

@@ -1,8 +1,11 @@
 import React from "react";
 
+// Displays match data in a table format
 const MatchTable = ({ matches }) => {
     return (
         <table style={{ width: "100%", borderCollapse: "collapse" }}>
+
+            {/* Table header */}
             <thead>
                 <tr style={{ background: "#f3f4f6" }}>
                     <th style={cell}>Home</th>
@@ -12,6 +15,7 @@ const MatchTable = ({ matches }) => {
                 </tr>
             </thead>
 
+            {/* Table body */}
             <tbody>
                 {matches.map((m, i) => (
                     <tr key={i}>
@@ -26,6 +30,7 @@ const MatchTable = ({ matches }) => {
     );
 };
 
+// Reusable cell styling
 const cell = {
     padding: 12,
     borderBottom: "1px solid #e5e7eb",

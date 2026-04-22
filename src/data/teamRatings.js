@@ -1,4 +1,5 @@
-// Team ELO Ratings
+// ===== TEAM ELO RATINGS =====
+// These ratings represent team strength used in prediction calculations
 
 export const footballRatings = {
     Arsenal: 1850,

@@ -2,10 +2,12 @@ import React from "react";
 import { NavLink, useNavigate } from "react-router-dom";
 import "../styles/home.css";
 
+// Statistics dashboard page
 const Statistics = () => {
 
     const navigate = useNavigate();
 
+    // Platform-wide stats
     const stats = [
         { label: "Matches Tracked", value: 124 },
         { label: "Football Teams", value: 20 },
@@ -13,6 +15,7 @@ const Statistics = () => {
         { label: "Cricket Teams", value: 12 }
     ];
 
+    // Top teams per sport
     const footballTop = [
         { name: "Arsenal", points: 67 },
         { name: "Manchester City", points: 60 },
@@ -57,12 +60,13 @@ const Statistics = () => {
 
             <main className="home-container">
 
+                {/* HERO */}
                 <section className="hero">
                     <h1>Sports Analytics</h1>
                     <p>Performance insights across multiple sports leagues.</p>
                 </section>
 
-                {/* GLOBAL STATS */}
+                {/* GLOBAL METRICS */}
                 <section className="features">
 
                     <h2>Platform Metrics</h2>
@@ -85,6 +89,7 @@ const Statistics = () => {
 
                     <h2 style={{ marginBottom: 20 }}>Top Teams</h2>
 
+                    {/* Displays top teams per sport */}
                     <div style={{
                         display: "grid",
                         gridTemplateColumns: "repeat(auto-fit,minmax(250px,1fr))",

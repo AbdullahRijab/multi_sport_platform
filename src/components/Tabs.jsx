@@ -1,16 +1,20 @@
 import React, { useState } from "react";
 
+// Generic tab component
 const Tabs = ({ tabs }) => {
+
+    // Track currently active tab
     const [active, setActive] = useState(0);
 
     return (
         <div>
-            {/* Tab buttons */}
+
+            {/* ================= TAB BUTTONS ================= */}
             <div style={{ display: "flex", gap: 10, marginBottom: 20 }}>
                 {tabs.map((tab, index) => (
                     <button
                         key={index}
-                        onClick={() => setActive(index)}
+                        onClick={() => setActive(index)} // Switch tab
                         style={{
                             padding: "8px 16px",
                             borderRadius: 8,
@@ -25,7 +29,7 @@ const Tabs = ({ tabs }) => {
                 ))}
             </div>
 
-            {/* Tab content */}
+            {/* ================= TAB CONTENT ================= */}
             <div>{tabs[active].content}</div>
         </div>
     );

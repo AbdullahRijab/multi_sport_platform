@@ -1,5 +1,6 @@
 import MatchPrediction from "../../components/analytics/MatchPrediction";
 
+// Displays basketball predictions
 export default function BasketballPrediction() {
 
     return (

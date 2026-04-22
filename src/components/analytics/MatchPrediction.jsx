@@ -6,9 +6,10 @@ import {
     cricketRatings
 } from "../../data/teamRatings";
 
+// Component for displaying match win probability
 export default function MatchPrediction({ teamAName, teamBName }) {
 
-    // Get rating from all sports
+    // Retrieve ratings from datasets
     const ratingA =
         footballRatings[teamAName] ||
         basketballRatings[teamAName] ||
@@ -19,6 +20,7 @@ export default function MatchPrediction({ teamAName, teamBName }) {
         basketballRatings[teamBName] ||
         cricketRatings[teamBName];
 
+    // Calculate win probabilities using Elo model
     const probA = calculateWinProbability(ratingA, ratingB);
     const probB = (100 - probA).toFixed(1);
 
@@ -33,9 +35,10 @@ export default function MatchPrediction({ teamAName, teamBName }) {
         >
             <h3>{teamAName} vs {teamBName}</h3>
 
-            {/* TEAM A */}
+            {/* TEAM A PROBABILITY */}
             <p>{teamAName}: {probA}%</p>
 
+            {/* Progress bar */}
             <div
                 style={{
                     background: "#ddd",
@@ -53,7 +56,7 @@ export default function MatchPrediction({ teamAName, teamBName }) {
                 ></div>
             </div>
 
-            {/* TEAM B */}
+            {/* TEAM B PROBABILITY */}
             <p style={{ marginTop: 15 }}>{teamBName}: {probB}%</p>
 
             <div

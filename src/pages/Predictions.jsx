@@ -1,6 +1,7 @@
 import { NavLink, useNavigate } from "react-router-dom";
 import "../styles/home.css";
 
+// Main predictions navigation page
 export default function Predictions() {
 
     const navigate = useNavigate();
@@ -13,6 +14,7 @@ export default function Predictions() {
             <header className="navbar">
                 <div className="nav-inner">
 
+                    {/* Logo navigation */}
                     <div
                         className="brand"
                         onClick={() => navigate("/")}
@@ -20,6 +22,7 @@ export default function Predictions() {
                         Multi-Sport Platform
                     </div>
 
+                    {/* Navigation links */}
                     <nav className="links">
                         <NavLink to="/" end className="nav-link">Home</NavLink>
                         <NavLink to="/sports" className="nav-link">Sports</NavLink>
@@ -32,6 +35,7 @@ export default function Predictions() {
 
             <main className="home-container">
 
+                {/* HERO SECTION */}
                 <section className="hero">
                     <h1>Match Predictions</h1>
                     <p>
@@ -39,8 +43,10 @@ export default function Predictions() {
                     </p>
                 </section>
 
+                {/* SPORT SELECTION */}
                 <section className="sports-section">
 
+                    {/* Football */}
                     <div
                         className="sport-card"
                         onClick={() => navigate("/predictions/football")}
@@ -50,6 +56,7 @@ export default function Predictions() {
                         <p>Premier League prediction model</p>
                     </div>
 
+                    {/* Basketball */}
                     <div
                         className="sport-card"
                         onClick={() => navigate("/predictions/basketball")}
@@ -59,6 +66,7 @@ export default function Predictions() {
                         <p>NBA win probability analysis</p>
                     </div>
 
+                    {/* Cricket */}
                     <div
                         className="sport-card"
                         onClick={() => navigate("/predictions/cricket")}

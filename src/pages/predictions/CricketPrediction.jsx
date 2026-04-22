@@ -1,5 +1,6 @@
 import MatchPrediction from "../../components/analytics/MatchPrediction";
 
+// Displays cricket predictions
 export default function CricketPrediction() {
 
     return (

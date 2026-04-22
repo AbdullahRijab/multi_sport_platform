@@ -1,8 +1,10 @@
 import SportPage from "../components/SportPage";
 import CricketAnalytics from "../components/analytics/CricketAnalytics";
 
+// Functional component for Cricket page
 export default function Cricket() {
 
+    // Match data (live, finished, upcoming)
     const matches = [
         { home: "India", away: "England", score: "253/7 (20.0) - 246/7 (20.0)", status: "FT" },
         { home: "India", away: "New Zealand", score: "255/5 (20.0) - 159 (19.0)", status: "FT" },
@@ -12,6 +14,7 @@ export default function Cricket() {
         { home: "Pakistan", away: "Bangladesh", score: "-", status: "Upcoming" }
     ];
 
+    // Group standings
     const group1 = [
         { name: "South Africa", points: 6 },
         { name: "India", points: 4 },
@@ -26,6 +29,7 @@ export default function Cricket() {
         { name: "Sri Lanka", points: 0 }
     ];
 
+    // Statistics for dashboard
     const stats = [
         { label: "Matches Today", value: 0 },
         { label: "Top Batsman", value: "Virat Kohli" },
@@ -44,7 +48,7 @@ export default function Cricket() {
                 { title: "Group 1", teams: group1 },
                 { title: "Group 2", teams: group2 }
             ]}
-            analytics={<CricketAnalytics />}
+            analytics={<CricketAnalytics />} // Analytics component
         />
     );
 }

@@ -3,6 +3,7 @@ import Tabs from "./Tabs";
 import MatchTable from "./MatchTable";
 import Leaderboard from "./Leaderboard";
 
+// Reusable component for all sports pages (Football, Basketball, Cricket)
 const SportPage = ({
     title,
     themeColor,
@@ -14,13 +15,16 @@ const SportPage = ({
     analytics
 }) => {
 
+    // Tab 1: Matches table
     const matchesTab = (
         <MatchTable matches={matches} />
     );
 
+    // Tab 2: Standings (supports grouped or single table)
     const standingsTab = (
         <div style={{ display: "grid", gap: 30 }}>
 
+            {/* Multiple groups (e.g., conferences/groups) */}
             {standingsGroups &&
                 standingsGroups.map((group, index) => (
                     <div key={index}>
@@ -29,6 +33,7 @@ const SportPage = ({
                     </div>
                 ))}
 
+            {/* Single standings table fallback */}
             {!standingsGroups && teams && (
                 <Leaderboard teams={teams} />
             )}
@@ -36,12 +41,13 @@ const SportPage = ({
         </div>
     );
 
+    // Tab 3: Analytics (charts + prediction)
     const analyticsTab = analytics;
 
     return (
         <div style={{ padding: 40 }}>
 
-            {/* HEADER */}
+            {/* ================= HEADER ================= */}
             <div
                 className="card"
                 style={{
@@ -53,7 +59,7 @@ const SportPage = ({
                 <p>{description}</p>
             </div>
 
-            {/* STATS */}
+            {/* ================= STATS SUMMARY ================= */}
             <div
                 style={{
                     display: "grid",
@@ -72,7 +78,7 @@ const SportPage = ({
                 ))}
             </div>
 
-            {/* TABS */}
+            {/* ================= TABS NAVIGATION ================= */}
             <Tabs
                 tabs={[
                     {

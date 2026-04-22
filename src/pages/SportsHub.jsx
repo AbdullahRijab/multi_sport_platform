@@ -4,10 +4,13 @@ import "../styles/sportshub.css";
 import "../styles/home.css";
 import { useNavigate, NavLink } from "react-router-dom";
 
+// Functional component for the Sports Hub page
 const SportsHub = () => {
 
+    // Hook for programmatic navigation
     const navigate = useNavigate();
 
+    // Array containing sports data (name, route, image, theme colour)
     const sports = [
         {
             name: "Football",
@@ -33,10 +36,11 @@ const SportsHub = () => {
 
         <div className="home-root">
 
-            {/* NAVBAR */}
+            {/* ================= NAVBAR ================= */}
             <header className="navbar">
                 <div className="nav-inner">
 
+                    {/* Clickable brand (returns to homepage) */}
                     <div
                         className="brand"
                         onClick={() => navigate("/")}
@@ -47,6 +51,7 @@ const SportsHub = () => {
                         Multi-Sport Platform
                     </div>
 
+                    {/* Navigation links */}
                     <nav className="links">
                         <NavLink to="/" end className="nav-link">Home</NavLink>
                         <NavLink to="/sports" className="nav-link">Sports</NavLink>
@@ -57,10 +62,10 @@ const SportsHub = () => {
                 </div>
             </header>
 
-
+            {/* ================= MAIN CONTENT ================= */}
             <div className="sports-hub-container">
 
-                {/* HERO (same as Home page) */}
+                {/* HERO SECTION */}
                 <section className="hero">
 
                     <h1>
@@ -74,7 +79,8 @@ const SportsHub = () => {
                 </section>
 
 
-                {/* SPORTS CARDS */}
+                {/* ================= SPORTS CARDS ================= */}
+                {/* Dynamically render cards for each sport */}
                 <section className="sports-grid">
 
                     {sports.map((sport) => (
@@ -83,14 +89,16 @@ const SportsHub = () => {
                             key={sport.name}
                             className="sports-card"
                             style={{ backgroundImage: `url(${sport.image})` }}
-                            onClick={() => navigate(sport.route)}
+                            onClick={() => navigate(sport.route)} // Navigate to selected sport page
                         >
 
+                            {/* Overlay colour for styling */}
                             <div
                                 className="sports-card-overlay"
                                 style={{ backgroundColor: sport.color }}
                             />
 
+                            {/* Card content */}
                             <div className="sports-card-content">
 
                                 <h2>{sport.name}</h2>
@@ -112,4 +120,5 @@ const SportsHub = () => {
     );
 };
 
+// Export component
 export default SportsHub;

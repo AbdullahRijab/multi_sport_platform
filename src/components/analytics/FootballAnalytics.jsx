@@ -16,6 +16,7 @@ import {
 
 import MatchPrediction from "./MatchPrediction";
 
+// Sample performance metrics for the team
 const performanceData = [
     { name: "Goals", value: 24 },
     { name: "Assists", value: 18 },
@@ -23,6 +24,7 @@ const performanceData = [
     { name: "Pass Accuracy", value: 85 }
 ];
 
+// Data representing goal trends across matches
 const trendData = [
     { match: "Match 1", goals: 2 },
     { match: "Match 2", goals: 3 },
@@ -31,30 +33,36 @@ const trendData = [
     { match: "Match 5", goals: 2 }
 ];
 
+// Possession distribution between teams
 const possessionData = [
     { name: "Team Possession", value: 60 },
     { name: "Opponent Possession", value: 40 }
 ];
 
+// Colours used in pie chart
 const COLORS = ["#4CAF50", "#FF5252"];
 
+// Functional component for Football Analytics
 export default function FootballAnalytics() {
 
     return (
 
         <div style={{ marginTop: 60 }}>
 
+            {/* Section title */}
             <h2 style={{ marginBottom: 30 }}>
                 Football Analytics ⚽
             </h2>
 
+            {/* Grid layout for charts */}
             <div style={{
                 display: "grid",
                 gridTemplateColumns: "repeat(auto-fit,minmax(350px,1fr))",
                 gap: 30
             }}>
 
-                {/* Performance Chart */}
+                {/* ================= BAR CHART ================= */}
+                {/* Displays team performance metrics */}
                 <div className="card">
 
                     <h3>Team Performance</h3>
@@ -79,7 +87,8 @@ export default function FootballAnalytics() {
 
                 </div>
 
-                {/* Goals Trend */}
+                {/* ================= LINE CHART ================= */}
+                {/* Shows trend of goals over recent matches */}
                 <div className="card">
 
                     <h3>Goals Trend</h3>
@@ -109,7 +118,8 @@ export default function FootballAnalytics() {
 
                 </div>
 
-                {/* Possession Chart */}
+                {/* ================= PIE CHART ================= */}
+                {/* Displays ball possession percentages */}
                 <div className="card">
 
                     <h3>Possession Distribution</h3>
@@ -146,8 +156,8 @@ export default function FootballAnalytics() {
 
             </div>
 
-            {/* Prediction Model */}
-
+            {/* ================= PREDICTION COMPONENT ================= */}
+            {/* Displays match prediction model */}
             <div style={{ marginTop: 40 }}>
                 <MatchPrediction
                     teamAName="Arsenal"

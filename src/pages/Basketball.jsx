@@ -1,8 +1,10 @@
 import SportPage from "../components/SportPage";
 import BasketballAnalytics from "../components/analytics/BasketballAnalytics";
 
+// Functional component for Basketball page
 export default function Basketball() {
 
+    // Static match data
     const matches = [
         { home: "Knicks", away: "Jazz", score: "134 - 117", status: "FT" },
         { home: "Hornets", away: "Kings", score: "117 - 109", status: "FT" },
@@ -13,6 +15,7 @@ export default function Basketball() {
         { home: "76ers", away: "Pistons", score: "-", status: "Upcoming" }
     ];
 
+    // Eastern Conference standings
     const easternTeams = [
         { name: "Pistons", points: 46 },
         { name: "Celtics", points: 43 },
@@ -31,6 +34,7 @@ export default function Basketball() {
         { name: "Pacers", points: 15 }
     ];
 
+    // Western Conference standings
     const westernTeams = [
         { name: "Thunder", points: 51 },
         { name: "Spurs", points: 48 },
@@ -49,6 +53,7 @@ export default function Basketball() {
         { name: "Kings", points: 16 }
     ];
 
+    // Key statistics
     const stats = [
         { label: "Games Tonight", value: 5 },
         { label: "Top Scorer", value: "Lebron James" },
@@ -67,7 +72,7 @@ export default function Basketball() {
                 { title: "Eastern Conference", teams: easternTeams },
                 { title: "Western Conference", teams: westernTeams }
             ]}
-            analytics={<BasketballAnalytics />}
+            analytics={<BasketballAnalytics />} // Analytics visualisation
         />
     );
 }
